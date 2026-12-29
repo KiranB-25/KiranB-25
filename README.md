@@ -1,37 +1,43 @@
 # Hi, I'm Kiran Bukhari 👋
 
-### Python & Software Developer | Building Real-World Backend, CLI & AI Applications
+### Full Stack Developer | Python • Django • React • AI Integration
 
-I'm a Computer Science student and Python developer focused on building practical software that solves real-world problems. I enjoy working with Python, object-oriented programming, backend development, automation, and AI-powered applications.
+I'm a Full Stack Developer focused on building modern web applications, backend systems, APIs, and practical software solutions that address real-world problems.
 
-My goal is to continuously improve my software engineering skills by building complete, well-structured projects rather than only small practice applications.
+My development work combines Python and Django for backend engineering with React and modern frontend technologies to build structured, scalable, and user-focused applications. I also explore AI integration and automation to develop smarter software solutions.
+
+I value clean code, maintainable architecture, practical problem-solving, and continuous improvement through real-world development projects.
 
 ## 🚀 What I Build
 
-* Python CLI applications
-* Backend and API-driven applications
-* Business management systems
-* Automation and developer tools
-* Data processing applications
-* AI-powered software solutions
+* Full Stack Web Applications
+* Backend Systems and REST APIs
+* Business Management Applications
+* Automation and Developer Tools
+* Data Processing Applications
+* AI-Powered Software Solutions
 
 ## 🛠️ Technologies & Skills
 
 **Languages & Core Concepts**
 
-`Python` • `OOP` • `Data Structures` • `Problem Solving` • `File Handling`
+`Python` • `JavaScript` • `HTML` • `CSS` • `OOP` • `Data Structures` • `Problem Solving` • `File Handling`
+
+**Frontend Development**
+
+`React` • `HTML5` • `CSS3` • `JavaScript`
 
 **Backend Development**
 
-`Django` • `FastAPI` • `REST APIs` • `Authentication` • `SQL`
+`Django` • `FastAPI` • `Django REST Framework` • `REST APIs` • `Authentication` • `SQL`
 
 **Databases & Tools**
 
 `PostgreSQL` • `SQLite` • `Git` • `GitHub` • `Docker`
 
-**Currently Exploring**
+**AI & Software Engineering**
 
-`Agentic AI` • `AI Integration` • `Clean Architecture` • `Software Design Principles`
+`Agentic AI` • `AI Integration` • `Clean Architecture` • `Software Design Principles` • `Automation`
 
 ## 📌 Featured Projects
 
@@ -61,20 +67,21 @@ A developer-focused tool for analyzing log files, identifying errors and warning
 
 ## 🎯 Current Focus
 
-I'm currently focused on strengthening my Python and software engineering skills by building real-world projects with:
+Focused on developing and improving full stack applications through:
 
-* Clean and maintainable code
-* Strong object-oriented design
-* Proper validation and error handling
-* Persistent data storage
-* Automated testing
-* Professional project documentation
+* Building backend services and RESTful APIs with Django and Python.
+* Developing responsive frontend interfaces with React, HTML, CSS, and JavaScript.
+* Designing database-driven applications.
+* Writing clean, maintainable, and reusable code.
+* Implementing proper validation, authentication, and error handling.
+* Exploring practical AI integration and automation.
+* Using Git, GitHub, and Docker in development workflows.
 
 ## 📫 Connect With Me
 
 * 📧 Email: **[kiranbukhari588@gmail.com](mailto:kiranbukhari588@gmail.com)**
 * 💼 LinkedIn: [Kiran Bukhari](https://www.linkedin.com/in/kiran-bukhari-b967742b9/)
 
-Feel free to explore my repositories and follow my journey as I continue building and improving real-world software projects.
+Feel free to explore my repositories, projects, and contributions.
 
-**Open to learning, collaboration, and new opportunities in Python and software development.**
+**Open to professional collaborations and opportunities in Full Stack Development, Python, Django, and AI-powered software development.**
